@@ -1,0 +1,19 @@
+.dashboard-page {
+  width: 100%;
+}
+
+.dashboard-header-override {
+  margin-bottom: 30px;
+}
+
+.dashboard-header-override h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.dashboard-header-override p {
+  font-size: 16px;
+  color: #6b7280;
+}
